@@ -1,0 +1,1 @@
+[Report a problem or ask for a feature](https://github.com/RayanAlyasi/AntiSpam-Bot/issues) · [README](https://github.com/RayanAlyasi/AntiSpam-Bot#readme) · [Releases](https://github.com/RayanAlyasi/AntiSpam-Bot/releases) · [Source](https://github.com/RayanAlyasi/AntiSpam-Bot) · MIT licence
