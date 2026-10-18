@@ -27,7 +27,7 @@ Off unless `AI_PROVIDER` is set. See [Turn on the AI check](Turn-On-the-AI-Check
 
 | Variable | Default | What it is |
 |---|---|---|
-| `AI_PROVIDER` | empty (off) | `anthropic` or `openai_compatible`. `google` is accepted but has no adapter in v0.1. |
+| `AI_PROVIDER` | empty (off) | `anthropic` or `openai_compatible`. |
 | `AI_BASE_URL` | empty | API address. Required for `openai_compatible`, e.g. `http://ollama:11434/v1`. |
 | `AI_MODEL` | empty | Model name. Required when a provider is set. |
 | `AI_API_KEY` | empty | API key. Required for `anthropic`. Optional for local servers. Never put it in `config.yaml`. |

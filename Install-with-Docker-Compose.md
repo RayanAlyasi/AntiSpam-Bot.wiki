@@ -67,8 +67,6 @@ Run the bot and its database on any Linux server with Docker.
 
 - The bot's web port (8080) only listens on `127.0.0.1`, and Postgres isn't published at all.
 - The image tag `:0.1` gets bug-fix releases automatically when you pull. See [Upgrade](Upgrade).
-- Before the first release image is published, build the bot from source instead:
-  `docker compose up -d --build`.
 
 > **If something goes wrong**
 > - `set POSTGRES_PASSWORD in .env` or `set HASH_KEY in .env`: that line in `.env` is still empty.

@@ -19,12 +19,12 @@ uncertain messages go straight to the admins.
 In a group set to ask before acting (`.askadmins before`), nothing is deleted until an admin decides,
 whatever the AI says.
 
-**The AI never bans on its own.** In v0.1 a ban resting on an AI verdict always goes to an admin,
+**The AI never bans on its own.** A ban resting on an AI verdict always goes to an admin,
 in every preset, even if you list `ai` as an auto-ban source.
 
 ## What the AI sees
 
-In v0.1, only the **one message**:
+Only the **one message**:
 
 - its text, cleaned up, with phone numbers, emails, mentions and people's names masked, and cut to
   1,000 characters per text part;
@@ -33,8 +33,7 @@ In v0.1, only the **one message**:
 - the names of the signals that made it look suspicious (for example, a new sender).
 
 The text is sent as data that the model is told not to follow as instructions. The bot does not send
-other members' messages, the group's name, or images. A short context of earlier messages is
-planned, with a per-group switch to turn it off.
+other members' messages, the group's name, or images.
 
 With a hosted provider (Anthropic, OpenAI) that text leaves your server. With a local model it
 doesn't. Only suspicious, uncertain messages are sent.

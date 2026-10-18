@@ -45,4 +45,4 @@ The bot never posts in the group. All its replies come by DM, or in your
 > **If something goes wrong**
 > - You got *I'm in <group> but I'm not an admin there*: make the bot an admin.
 > - No DM at all: the bot only DMs people who have messaged it. Send it `start`.
-> - Invite links don't work: in v0.1 the bot can't join from a link. Add it to the group yourself.
+> - The bot doesn't join groups from an invite link. Add its number to the group yourself.

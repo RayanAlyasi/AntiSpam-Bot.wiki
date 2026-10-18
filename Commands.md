@@ -80,12 +80,6 @@ Details: [Use the blacklist](Use-the-Blacklist).
 community, and then `.mode`, `.preset`, `.askadmins`, `.block`, `.blocknew`, `.allow <type>`, `.set`
 and `.blacklist add` / `remove` change every group of it that you admin. See [Communities](Communities).
 
-## Not in v0.1
-
-These reply *isn't available in this version*: `.undo`, `.unallow`, `.domain`, `.word`, `.login`,
-`.allow` for a member (it only takes a message type), joining a group from an invite link, and
-today's counts in `.status`.
-
 ## Arabic commands
 
 Arabic commands work too, and the reply is in Arabic:

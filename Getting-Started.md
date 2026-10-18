@@ -25,6 +25,6 @@ week of testing in shadow mode before the bot acts on its own.
 
 - The bot is one container, plus a PostgreSQL container that holds everything, including the
   WhatsApp login. Back it up: see [Back up and restore](Back-Up-and-Restore).
-- You run the bot from WhatsApp itself: there's no web dashboard in v0.1.
+- You run the bot from WhatsApp itself, with a few commands on the server.
 - The bot only reads groups where it has been added, and it only acts in groups where it's an
   admin.

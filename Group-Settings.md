@@ -67,9 +67,8 @@ Each cell applies to spam from **new or unknown** senders:
 | `delete_only` | Delete. Never ban. |
 | `allow` | Spam detection doesn't act on this type (it's still recorded). |
 
-Change a row with `.autoban links ask`. The `ai` evidence source is ignored until the AI has a
-track record, which v0.1 doesn't measure: **the AI never auto-bans in v0.1**. Heuristic rules can
-never ban.
+Change a row with `.autoban links ask`. The `ai` evidence source is ignored, so **the AI never
+auto-bans**: a ban resting on an AI verdict always goes to an admin. Heuristic rules can never ban.
 
 ## Who is never banned automatically
 

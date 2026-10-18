@@ -59,12 +59,6 @@ or `burst` is risky**, and the bot logs a warning if you do. See
 It applies to a group until that group's settings are first changed and saved. Changing it later
 also affects groups that were never changed.
 
-## `presets`
-
-| Key | Default | Meaning |
-|---|---|---|
-| `presets.default` | `standard` | Documented as the preset for new groups, but nothing applies it yet in v0.1. Choose a preset per group with `.preset`. |
-
 ## `scoring`
 
 | Key | Default | Meaning |
@@ -83,7 +77,7 @@ and `AI_TIMEOUT` override these keys. See [Turn on the AI check](Turn-On-the-AI-
 
 | Key | Default | Meaning |
 |---|---|---|
-| `ai.provider` | empty (off) | `anthropic` or `openai_compatible` (`google` has no adapter in v0.1). |
+| `ai.provider` | empty (off) | `anthropic` or `openai_compatible`. |
 | `ai.base_url` | empty | API address. Required for `openai_compatible`. |
 | `ai.model` | empty | Model name. Required when a provider is set. |
 | `ai.api_key_env` | `AI_API_KEY` | The **name** of the variable that holds the key, in capitals. The key itself is never read from the file. |

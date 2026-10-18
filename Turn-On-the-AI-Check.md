@@ -76,7 +76,6 @@ To turn it off everywhere, remove `AI_PROVIDER` and apply the change.
 > **If something goes wrong**
 > - The bot won't start: the logs name the missing setting. A provider needs `AI_MODEL`;
 >   `anthropic` needs `AI_API_KEY`; `openai_compatible` needs `AI_BASE_URL`.
-> - `google` is accepted in the settings but has no adapter in v0.1: the bot refuses to start with it.
 > - Many messages still go to the admins: a timeout, an error or an unsure answer always sends the
 >   message to the admins and never deletes it. Check the logs and your timeout.
-> - The AI never bans on its own in v0.1. A ban from an AI verdict always waits for an admin.
+> - The AI never bans on its own. A ban from an AI verdict always waits for an admin.

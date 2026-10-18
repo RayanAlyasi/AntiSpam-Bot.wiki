@@ -18,9 +18,6 @@ it's an admin. Normal messages are kept for 72 hours and then deleted: [Privacy]
 The bot understands Arabic commands and replies in Arabic. It matches Arabic and English spam. This
 wiki is in English for now.
 
-**Is there a website or dashboard?**
-Not in v0.1. You run everything from WhatsApp and a few server commands.
-
 **How many groups can one bot protect?**
 Many. WhatsApp pacing, not the server, is the limit. Add the bot to each group.
 
@@ -56,7 +53,7 @@ New groups start by asking the admins first: the message stays up until an admin
 It never acts on admins. A long-time member's spam is deleted, but the ban goes to the admins.
 
 **Can the AI ban someone?**
-No. In v0.1 a ban never rests on an AI verdict alone.
+No. A ban never rests on an AI verdict alone: it always goes to an admin.
 
 **How do I stop it in one group?**
 Send `.mode pause`. For good, remove the bot from the group.
@@ -69,10 +66,6 @@ Reply `.spam` to a message. It deletes it, bans the sender, and remembers the pa
 
 **How do I undo a mistake?**
 Reply `.ok` to the message. The member is trusted again. `.unban <number>` lifts a ban.
-
-**Can I add a blocked word or domain?**
-Not yet: `.word` and `.domain` aren't in v0.1. Use `.block links` for a type of message, or reply
-`.spam` to an example.
 
 ## Running it
 

@@ -90,8 +90,7 @@ sent. Make it an admin again. The operator also gets an alert.
    ignored without a reply.
 3. In a DM with several groups, pick one: `.groups` then `.use 1`.
 4. Check the number is connected (`/readyz`, [Health and metrics](Health-and-Metrics)).
-5. A typed command isn't available in v0.1? The bot says *… isn't available in this version*.
-   See [Commands](Commands#not-in-v01).
+5. Check the spelling against the [command list](Commands). Send `.help` to see what the bot offers.
 
 ## Spam wasn't deleted
 
