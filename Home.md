@@ -32,8 +32,7 @@ and removes spammers. It never posts anything in those groups.
 | Looking for one setting or command | [Commands](Commands), [Group settings](Group-Settings), [Environment variables](Environment-Variables) |
 | Stuck | [Troubleshooting](Troubleshooting) and [FAQ](FAQ) |
 
-> **Version.** This wiki describes v0.1. Anything marked *coming in the next release* isn't in
-> v0.1 yet.
+> **Version.** This wiki describes v0.1.0.
 
 > **Language.** The wiki is in English for now. An Arabic version may follow. The bot itself
 > already answers in Arabic when you use the Arabic commands.

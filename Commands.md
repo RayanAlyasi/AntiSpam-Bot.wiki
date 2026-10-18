@@ -74,6 +74,12 @@ Every setting and its default: [Group settings](Group-Settings).
 
 Details: [Use the blacklist](Use-the-Blacklist).
 
+## Communities
+
+`.groups` lists each community with its groups indented under it. `.use` can pick a whole
+community, and then `.mode`, `.preset`, `.askadmins`, `.block`, `.blocknew`, `.allow <type>`, `.set`
+and `.blacklist add` / `remove` change every group of it that you admin. See [Communities](Communities).
+
 ## Not in v0.1
 
 These reply *isn't available in this version*: `.undo`, `.unallow`, `.domain`, `.word`, `.login`,

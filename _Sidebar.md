@@ -16,8 +16,8 @@
 - [Back up and restore](Back-Up-and-Restore)
 - [Upgrade](Upgrade)
 - [Move to a new server](Move-to-a-New-Server)
-- [Import a spam dataset](Import-a-Spam-Dataset) *(coming)*
-- [Communities](Communities) *(coming)*
+- [Import a spam dataset](Import-a-Spam-Dataset)
+- [Communities](Communities)
 
 **Admin guide**
 - [Admin guide](Admin-Guide)
